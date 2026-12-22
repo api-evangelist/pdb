@@ -138,23 +138,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.rcsb.org)
 - [Documentation](https://www.rcsb.org/docs/programmatic-access/web-apis-overview)
 - [Getting started](https://www.rcsb.org/docs/programmatic-access)
+- [Support](https://www.rcsb.org/help)
 - [Blog](https://www.rcsb.org/pages/news)
+- [Terms of service](https://www.rcsb.org/pages/policies)
+- [Privacy policy](https://www.rcsb.org/pages/policies)
+- [GitHub](https://github.com/rcsb)
 - [Status](https://www.rcsb.org/pages/policies)
 
 ## API Evangelist rating
 
-**Kin Score 25.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 40.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 28.9 |
+| Contract quality | 43.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 5.3 |
+| Access clarity | 10.6 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 22.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -177,8 +181,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 4.7** — Health
+**Regulatory alignment 0.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pdb/](https://apis.io/providers/pdb/).
 
